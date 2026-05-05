@@ -1,0 +1,2 @@
+cli.py:ChatChat服务端的命令行入口文件，把几个核心功能组织成ChatChat命令。
+init_database.py：数据预处理 + 向量库构建/更新
